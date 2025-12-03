@@ -1,0 +1,90 @@
+body {
+  background-color: #fff5f0;
+  font-family: 'Poppins', sans-serif;
+  color: #3d2f26;
+  margin: 0;
+}
+
+.card {
+  border-radius: 14px;
+  background-color: #ffffff;
+  border: 1px solid #e3d4c3;
+  box-shadow: 0 4px 12px rgba(111, 78, 55, 0.15);
+}
+
+h4, h1, h2 {
+  color: #6f4e37;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.form-label {
+  color: #5a3e2d;
+  font-weight: 500;
+}
+
+.form-control {
+  border: 1px solid #d6bfa3;
+  border-radius: 8px;
+  background-color: #fffaf5;
+  color: #4a3628;
+  font-size: 0.95rem;
+  transition: all 0.2s ease-in-out;
+}
+
+.form-control:focus {
+  border-color: #a67b5b;
+  box-shadow: 0 0 5px rgba(166, 123, 91, 0.3);
+}
+
+.btn-primary {
+  background-color: #e04e39 !important;
+  border: none !important;
+  border-radius: 8px;
+  padding: 10px 0;
+  font-weight: 500;
+  letter-spacing: 0.3px;
+  transition: background 0.2s ease-in-out, transform 0.2s;
+  color: #fff;
+}
+
+.btn-primary:hover {
+  background-color: #c43c28 !important;
+  transform: translateY(-2px);
+}
+
+.btn-outline-secondary, .btn-outline-success {
+  background-color: transparent;
+  border: 2px solid #e0b763;
+  color: #e0b763;
+}
+
+.btn-outline-secondary:hover, .btn-outline-success:hover {
+  background-color: #e0b763;
+  color: #fff;
+}
+
+a {
+  color: #e04e39;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease-in-out;
+}
+
+a:hover {
+  color: #c43c28;
+  text-decoration: underline;
+}
+
+.swal2-popup {
+  border-radius: 14px !important;
+  font-family: 'Poppins', sans-serif;
+  color: #4a3628 !important;
+}
+
+@media (max-width: 480px) {
+  .card {
+    width: 90% !important;
+    padding: 20px !important;
+  }
+}
